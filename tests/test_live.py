@@ -8,7 +8,6 @@ from pathlib import Path
 import pytest
 
 from threadferry.classify import classify_thread
-from threadferry.graph_cases import build_graph
 from threadferry.repair import repair_sqlite_copy
 from threadferry.scan import scan_sqlite
 
@@ -19,6 +18,8 @@ def test_live_create_scan_repair_resume(tmp_path: Path) -> None:
     from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
     from langgraph.checkpoint.sqlite import SqliteSaver
     from langgraph.types import Command
+
+    from threadferry.graph_cases import build_graph
 
     source = tmp_path / "source.sqlite"
     ctx = SqliteSaver.from_conn_string(str(source))
