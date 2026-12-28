@@ -1,0 +1,320 @@
+{
+  "criterion": "S4",
+  "description": "repair >=80% of threads labelled repairable with 0 false 'repaired' claims",
+  "false_repaired_claims": 0,
+  "repair_rate": 1.0,
+  "repairable_total": 18,
+  "repaired": 18,
+  "rows": [
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p2-missing_allowlist-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "output_note": "done:alpha:7",
+      "pair": "p2",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p2-missing_allowlist-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "output_note": "done:alpha:7",
+      "pair": "p2",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p2-missing_allowlist-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "output_note": "done:alpha:7",
+      "pair": "p2",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p2-missing_allowlist-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "output_note": "done:alpha:7",
+      "pair": "p2",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p2-missing_allowlist-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "output_note": "done:alpha:7",
+      "pair": "p2",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p2-missing_allowlist-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "output_note": "done:alpha:7",
+      "pair": "p2",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p3-missing_allowlist-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "output_note": "done:alpha:7",
+      "pair": "p3",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p3-missing_allowlist-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "output_note": "done:alpha:7",
+      "pair": "p3",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p3-missing_allowlist-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "output_note": "done:alpha:7",
+      "pair": "p3",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p3-missing_allowlist-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "output_note": "done:alpha:7",
+      "pair": "p3",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p3-missing_allowlist-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "output_note": "done:alpha:7",
+      "pair": "p3",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p3-missing_allowlist-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "output_note": "done:alpha:7",
+      "pair": "p3",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p4-missing_allowlist-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "output_note": "done:alpha:7",
+      "pair": "p4",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p4-missing_allowlist-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "output_note": "done:alpha:7",
+      "pair": "p4",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p4-missing_allowlist-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "output_note": "done:alpha:7",
+      "pair": "p4",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p4-missing_allowlist-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "output_note": "done:alpha:7",
+      "pair": "p4",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p4-missing_allowlist-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "output_note": "done:alpha:7",
+      "pair": "p4",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    },
+    {
+      "actual_resume_ok": true,
+      "allowlist_add": [
+        "threadferry.graph_cases.Payload"
+      ],
+      "change_type": "missing_allowlist",
+      "claimed_repaired": true,
+      "classification": "REPAIRABLE",
+      "error": null,
+      "id": "p4-missing_allowlist-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "output_note": "done:alpha:7",
+      "pair": "p4",
+      "repair_action": "serializer_allowlist_sidecar",
+      "repair_plan_can_repair": true
+    }
+  ],
+  "threshold": {
+    "false_repaired_claims": 0,
+    "min_repair_rate": 0.8
+  }
+}

@@ -1,0 +1,6818 @@
+{
+  "cases": [
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p1-identity-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p1-identity-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p1-identity-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p1-identity-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p1-identity-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p1-identity-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p1-extra-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p1-extra-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p1-extra-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p1-extra-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p1-extra-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p1-extra-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p1-dict_payload-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p1-dict_payload-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p1-dict_payload-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p1-dict_payload-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p1-dict_payload-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p1-dict_payload-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "allowlist_present",
+      "id": "p1-allowlist_present-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "allowlist_present",
+      "id": "p1-allowlist_present-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "allowlist_present",
+      "id": "p1-allowlist_present-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "allowlist_present",
+      "id": "p1-allowlist_present-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "allowlist_present",
+      "id": "p1-allowlist_present-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "allowlist_present",
+      "id": "p1-allowlist_present-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p1-missing_allowlist-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p1-missing_allowlist-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p1-missing_allowlist-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p1-missing_allowlist-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p1-missing_allowlist-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p1-missing_allowlist-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p1-field_missing-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p1-field_missing-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p1-field_missing-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p1-field_missing-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p1-field_missing-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p1-field_missing-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p1-removed_node-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p1-removed_node-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p1-removed_node-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p1-removed_node-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p1-removed_node-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p1-removed_node-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p1-strict_dict_node-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p1-strict_dict_node-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p1-strict_dict_node-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p1-strict_dict_node-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p1-strict_dict_node-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p1-strict_dict_node-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p1-corrupt_blob-00",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p1-corrupt_blob-01",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p1-corrupt_blob-02",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p1-corrupt_blob-03",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p1-corrupt_blob-04",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p1-corrupt_blob-05",
+      "new_env": "e1",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p1",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e1"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p2-identity-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p2-identity-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p2-identity-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p2-identity-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p2-identity-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p2-identity-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p2-extra-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p2-extra-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p2-extra-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p2-extra-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p2-extra-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p2-extra-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p2-dict_payload-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p2-dict_payload-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p2-dict_payload-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p2-dict_payload-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p2-dict_payload-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p2-dict_payload-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_dict",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p2-allowlist_present-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p2-allowlist_present-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p2-allowlist_present-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p2-allowlist_present-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p2-allowlist_present-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p2-allowlist_present-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p2-missing_allowlist-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p2-missing_allowlist-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p2-missing_allowlist-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p2-missing_allowlist-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p2-missing_allowlist-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p2-missing_allowlist-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p2-field_missing-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p2-field_missing-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p2-field_missing-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p2-field_missing-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p2-field_missing-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p2-field_missing-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p2-removed_node-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p2-removed_node-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p2-removed_node-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p2-removed_node-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p2-removed_node-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p2-removed_node-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p2-strict_dict_node-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p2-strict_dict_node-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p2-strict_dict_node-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p2-strict_dict_node-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p2-strict_dict_node-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p2-strict_dict_node-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p2-corrupt_blob-00",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p2-corrupt_blob-01",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p2-corrupt_blob-02",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p2-corrupt_blob-03",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p2-corrupt_blob-04",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p2-corrupt_blob-05",
+      "new_env": "e2",
+      "old_env": "e0",
+      "old_variant": "old_default",
+      "pair": "p2",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p3-identity-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p3-identity-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p3-identity-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p3-identity-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p3-identity-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p3-identity-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p3-extra-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p3-extra-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p3-extra-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p3-extra-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p3-extra-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p3-extra-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p3-dict_payload-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_dict",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p3-dict_payload-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_dict",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p3-dict_payload-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_dict",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p3-dict_payload-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_dict",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p3-dict_payload-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_dict",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p3-dict_payload-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_dict",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p3-allowlist_present-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p3-allowlist_present-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p3-allowlist_present-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p3-allowlist_present-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p3-allowlist_present-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p3-allowlist_present-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p3-missing_allowlist-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p3-missing_allowlist-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p3-missing_allowlist-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p3-missing_allowlist-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p3-missing_allowlist-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p3-missing_allowlist-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p3-field_missing-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p3-field_missing-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p3-field_missing-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p3-field_missing-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p3-field_missing-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p3-field_missing-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p3-removed_node-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p3-removed_node-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p3-removed_node-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p3-removed_node-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p3-removed_node-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p3-removed_node-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p3-strict_dict_node-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p3-strict_dict_node-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p3-strict_dict_node-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p3-strict_dict_node-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p3-strict_dict_node-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p3-strict_dict_node-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p3-corrupt_blob-00",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p3-corrupt_blob-01",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p3-corrupt_blob-02",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p3-corrupt_blob-03",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p3-corrupt_blob-04",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p3-corrupt_blob-05",
+      "new_env": "e2",
+      "old_env": "e1",
+      "old_variant": "old_default",
+      "pair": "p3",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e2"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p4-identity-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p4-identity-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p4-identity-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p4-identity-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p4-identity-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "identity",
+      "id": "p4-identity-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p4-extra-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p4-extra-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p4-extra-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p4-extra-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p4-extra-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "extra",
+      "id": "p4-extra-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "extra"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p4-dict_payload-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_dict",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p4-dict_payload-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_dict",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p4-dict_payload-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_dict",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p4-dict_payload-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_dict",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p4-dict_payload-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_dict",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "dict_payload",
+      "id": "p4-dict_payload-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_dict",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p4-allowlist_present-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p4-allowlist_present-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p4-allowlist_present-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p4-allowlist_present-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p4-allowlist_present-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [
+        "threadferry.graph_cases.Payload",
+        "threadferry.graph_cases.Attachment"
+      ],
+      "change_type": "allowlist_present",
+      "id": "p4-allowlist_present-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [
+            "threadferry.graph_cases.Payload",
+            "threadferry.graph_cases.Attachment"
+          ],
+          "blocks_unlisted_types": true,
+          "mode": "allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p4-missing_allowlist-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p4-missing_allowlist-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p4-missing_allowlist-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p4-missing_allowlist-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p4-missing_allowlist-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "missing_allowlist",
+      "id": "p4-missing_allowlist-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p4-field_missing-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p4-field_missing-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p4-field_missing-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p4-field_missing-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p4-field_missing-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "field_missing",
+      "id": "p4-field_missing-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "summary",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "summary"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p4-removed_node-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p4-removed_node-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p4-removed_node-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p4-removed_node-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p4-removed_node-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "removed_node",
+      "id": "p4-removed_node-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "removed"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p4-strict_dict_node-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p4-strict_dict_node-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p4-strict_dict_node-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p4-strict_dict_node-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p4-strict_dict_node-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "strict_dict_node",
+      "id": "p4-strict_dict_node-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "empty_allowlist",
+      "target_spec": {
+        "node_payload_access": "dict",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": true,
+          "mode": "empty_allowlist"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "dict_access"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p4-corrupt_blob-00",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 0,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p4-corrupt_blob-01",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 1,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p4-corrupt_blob-02",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 2,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p4-corrupt_blob-03",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 3,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p4-corrupt_blob-04",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 4,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    },
+    {
+      "allowed_types": [],
+      "change_type": "corrupt_blob",
+      "id": "p4-corrupt_blob-05",
+      "new_env": "e3",
+      "old_env": "e2",
+      "old_variant": "old_default",
+      "pair": "p4",
+      "seed": 5,
+      "serde_mode": "default",
+      "target_spec": {
+        "node_payload_access": "attr",
+        "nodes": [
+          "prepare",
+          "review",
+          "finish"
+        ],
+        "required_channels": [
+          "payload",
+          "note",
+          "count"
+        ],
+        "serde": {
+          "allowed_types": [],
+          "blocks_unlisted_types": false,
+          "mode": "default"
+        },
+        "target_env": "e3"
+      },
+      "target_variant": "default"
+    }
+  ],
+  "change_types": [
+    "identity",
+    "extra",
+    "dict_payload",
+    "allowlist_present",
+    "missing_allowlist",
+    "field_missing",
+    "removed_node",
+    "strict_dict_node",
+    "corrupt_blob"
+  ],
+  "pairs": [
+    {
+      "id": "p1",
+      "new_env": "e1",
+      "old_env": "e0"
+    },
+    {
+      "id": "p2",
+      "new_env": "e2",
+      "old_env": "e0"
+    },
+    {
+      "id": "p3",
+      "new_env": "e2",
+      "old_env": "e1"
+    },
+    {
+      "id": "p4",
+      "new_env": "e3",
+      "old_env": "e2"
+    }
+  ],
+  "seeds_per_cell": 6
+}

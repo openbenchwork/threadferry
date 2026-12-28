@@ -1,0 +1,1023 @@
+{
+  "cases": [
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p1-identity-00",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p1-identity-01",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p1-identity-02",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p1-identity-03",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p1-identity-04",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p1-identity-05",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p1-extra-00",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p1-extra-01",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p1-extra-02",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p1-extra-03",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p1-extra-04",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p1-extra-05",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p1-dict_payload-00",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p1-dict_payload-01",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p1-dict_payload-02",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p1-dict_payload-03",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p1-dict_payload-04",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p1-dict_payload-05",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p1-allowlist_present-00",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p1-allowlist_present-01",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p1-allowlist_present-02",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p1-allowlist_present-03",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p1-allowlist_present-04",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p1-allowlist_present-05",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "missing_allowlist",
+      "false_alarm": false,
+      "id": "p1-missing_allowlist-00",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "missing_allowlist",
+      "false_alarm": false,
+      "id": "p1-missing_allowlist-01",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "missing_allowlist",
+      "false_alarm": false,
+      "id": "p1-missing_allowlist-02",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "missing_allowlist",
+      "false_alarm": false,
+      "id": "p1-missing_allowlist-03",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "missing_allowlist",
+      "false_alarm": false,
+      "id": "p1-missing_allowlist-04",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "missing_allowlist",
+      "false_alarm": false,
+      "id": "p1-missing_allowlist-05",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p1-strict_dict_node-00",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p1-strict_dict_node-01",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p1-strict_dict_node-02",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p1-strict_dict_node-03",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p1-strict_dict_node-04",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p1-strict_dict_node-05",
+      "pair": "p1",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p2-identity-00",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p2-identity-01",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p2-identity-02",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p2-identity-03",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p2-identity-04",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p2-identity-05",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p2-extra-00",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p2-extra-01",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p2-extra-02",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p2-extra-03",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p2-extra-04",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p2-extra-05",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p2-dict_payload-00",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p2-dict_payload-01",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p2-dict_payload-02",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p2-dict_payload-03",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p2-dict_payload-04",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p2-dict_payload-05",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p2-allowlist_present-00",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p2-allowlist_present-01",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p2-allowlist_present-02",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p2-allowlist_present-03",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p2-allowlist_present-04",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p2-allowlist_present-05",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p2-strict_dict_node-00",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p2-strict_dict_node-01",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p2-strict_dict_node-02",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p2-strict_dict_node-03",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p2-strict_dict_node-04",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p2-strict_dict_node-05",
+      "pair": "p2",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p3-identity-00",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p3-identity-01",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p3-identity-02",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p3-identity-03",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p3-identity-04",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p3-identity-05",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p3-extra-00",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p3-extra-01",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p3-extra-02",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p3-extra-03",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p3-extra-04",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p3-extra-05",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p3-dict_payload-00",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p3-dict_payload-01",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p3-dict_payload-02",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p3-dict_payload-03",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p3-dict_payload-04",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p3-dict_payload-05",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p3-allowlist_present-00",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p3-allowlist_present-01",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p3-allowlist_present-02",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p3-allowlist_present-03",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p3-allowlist_present-04",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p3-allowlist_present-05",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p3-strict_dict_node-00",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p3-strict_dict_node-01",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p3-strict_dict_node-02",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p3-strict_dict_node-03",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p3-strict_dict_node-04",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p3-strict_dict_node-05",
+      "pair": "p3",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p4-identity-00",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p4-identity-01",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p4-identity-02",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p4-identity-03",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p4-identity-04",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "identity",
+      "false_alarm": false,
+      "id": "p4-identity-05",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p4-extra-00",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p4-extra-01",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p4-extra-02",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p4-extra-03",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p4-extra-04",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "extra",
+      "false_alarm": false,
+      "id": "p4-extra-05",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p4-dict_payload-00",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p4-dict_payload-01",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p4-dict_payload-02",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p4-dict_payload-03",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p4-dict_payload-04",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "dict_payload",
+      "false_alarm": false,
+      "id": "p4-dict_payload-05",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p4-allowlist_present-00",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p4-allowlist_present-01",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p4-allowlist_present-02",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p4-allowlist_present-03",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p4-allowlist_present-04",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "allowlist_present",
+      "false_alarm": false,
+      "id": "p4-allowlist_present-05",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p4-strict_dict_node-00",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p4-strict_dict_node-01",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p4-strict_dict_node-02",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p4-strict_dict_node-03",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p4-strict_dict_node-04",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    },
+    {
+      "actual_resume_ok": true,
+      "change_type": "strict_dict_node",
+      "false_alarm": false,
+      "id": "p4-strict_dict_node-05",
+      "pair": "p4",
+      "predicted_class": "SAFE"
+    }
+  ],
+  "controls": {
+    "false_positive_rate": 0.0,
+    "false_positives": 0,
+    "total": 126
+  },
+  "criterion": "S3",
+  "description": "<=2% false alarms on 50+ safe changes",
+  "threshold": {
+    "max_false_positive_rate": 0.02,
+    "min_total": 50
+  }
+}

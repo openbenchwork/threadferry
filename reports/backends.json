@@ -1,0 +1,40 @@
+{
+  "criterion": "S5",
+  "description": "source DB unchanged on both backends (SQLite sha256 and PostgreSQL dump hash before/after)",
+  "passed": true,
+  "postgresql": {
+    "backend": "postgresql",
+    "dump_sha256_after": "29ff3d2a4ced6aacd45c6faa21114dc39ad671b6851149e52fe0c64442306082",
+    "dump_sha256_before": "29ff3d2a4ced6aacd45c6faa21114dc39ad671b6851149e52fe0c64442306082",
+    "image": "postgres:18-bookworm",
+    "image_id": "sha256:d010eedf02d9fddccef1645e12d6ea4154b2b412606e130bc2149740613fcbc0",
+    "paused_nodes": [
+      "review"
+    ],
+    "repair_copy_from_pg_can_repair": true,
+    "scan_ok": true,
+    "scanned_checkpoints": 3,
+    "scanned_threads": 1,
+    "source_db_id": "p2-missing_allowlist-00",
+    "typed_objects": [
+      "threadferry.graph_cases.Payload"
+    ],
+    "unchanged": true
+  },
+  "sqlite": {
+    "backend": "sqlite",
+    "repair_copy_created": true,
+    "repair_plan_can_repair": true,
+    "scan_ok": true,
+    "scanned_checkpoints": 3,
+    "scanned_threads": 1,
+    "sha256_after": "1634f9fb446a67ae0b39688eaeecfecd8c37474d75280457bc78873c8d536877",
+    "sha256_before": "1634f9fb446a67ae0b39688eaeecfecd8c37474d75280457bc78873c8d536877",
+    "source_db_id": "p2-missing_allowlist-00",
+    "unchanged": true
+  },
+  "threshold": {
+    "postgresql_unchanged": true,
+    "sqlite_unchanged": true
+  }
+}

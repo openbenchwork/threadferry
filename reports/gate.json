@@ -1,0 +1,197 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "classify >=95% of 200+ threads correctly across 8+ change types and 4+ version pairs against actual resume results",
+      "id": "S1",
+      "observed": {
+        "accuracy": 1.0,
+        "actual_failures": 90,
+        "baseline_caught_failures": 24,
+        "baseline_recall": 0.26666666666666666,
+        "change_types": 9,
+        "correct": 216,
+        "reported_baseline": {
+          "actual_failures": 90,
+          "caught_failures": 24,
+          "definition": "load each thread in target env with default SqliteSaver.get_tuple and access checkpoint['channel_values']; exception counts as caught",
+          "recall": 0.26666666666666666
+        },
+        "reported_summary": {
+          "accuracy": 1.0,
+          "actual_failures": 90,
+          "change_types": 9,
+          "correct": 216,
+          "predicted_broken": 72,
+          "predicted_repairable": 18,
+          "predicted_safe": 126,
+          "total": 216,
+          "version_pairs": 4
+        },
+        "total": 216,
+        "version_pairs": 4
+      },
+      "passed": true,
+      "threshold": "total>=200, change_types>=8, version_pairs>=4, accuracy>=0.95"
+    },
+    {
+      "description": "reproduce #7695 on langgraph 1.2.9 with checkpoint 4.1.1, and strict-mode silent change",
+      "id": "S2",
+      "observed": {
+        "repro_7695": {
+          "control_resume_ok": true,
+          "error": "AttributeError: 'dict' object has no attribute 'label'",
+          "payload_type": "dict",
+          "reproduced": true,
+          "resume_ok": false,
+          "versions": {
+            "langgraph": "1.2.9",
+            "langgraph-checkpoint": "4.1.1",
+            "langgraph-checkpoint-sqlite": "3.0.3",
+            "pydantic": "2.14.4"
+          }
+        },
+        "reproduced": true,
+        "strict_mode_silent": {
+          "blocked_loaded_type": "dict",
+          "blocked_raised": false,
+          "control_loaded_type": "UserModel",
+          "reproduced": true
+        },
+        "versions_ok": true
+      },
+      "passed": true,
+      "threshold": "both reproduced; langgraph==1.2.9, checkpoint==4.1.1; strict returns dict with no exception while control restores UserModel"
+    },
+    {
+      "description": "<=2% false alarms on 50+ safe changes",
+      "id": "S3",
+      "observed": {
+        "false_positive_rate": 0.0,
+        "false_positives": 0,
+        "reported": {
+          "false_positive_rate": 0.0,
+          "false_positives": 0,
+          "total": 126
+        },
+        "total": 126
+      },
+      "passed": true,
+      "threshold": "total>=50, false_positive_rate<=0.02"
+    },
+    {
+      "description": "repair >=80% of threads labelled repairable with 0 false 'repaired' claims",
+      "id": "S4",
+      "observed": {
+        "false_repaired_claims": 0,
+        "repair_rate": 1.0,
+        "repairable_total": 18,
+        "repaired": 18,
+        "reported": {
+          "false_repaired_claims": 0,
+          "repair_rate": 1.0,
+          "repairable_total": 18,
+          "repaired": 18
+        }
+      },
+      "passed": true,
+      "threshold": "repair_rate>=0.80, false_repaired_claims==0"
+    },
+    {
+      "description": "source DB unchanged on both backends (SQLite sha256 and PostgreSQL dump hash before/after)",
+      "id": "S5",
+      "observed": {
+        "postgresql": {
+          "backend": "postgresql",
+          "dump_sha256_after": "29ff3d2a4ced6aacd45c6faa21114dc39ad671b6851149e52fe0c64442306082",
+          "dump_sha256_before": "29ff3d2a4ced6aacd45c6faa21114dc39ad671b6851149e52fe0c64442306082",
+          "image": "postgres:18-bookworm",
+          "image_id": "sha256:d010eedf02d9fddccef1645e12d6ea4154b2b412606e130bc2149740613fcbc0",
+          "paused_nodes": [
+            "review"
+          ],
+          "repair_copy_from_pg_can_repair": true,
+          "scan_ok": true,
+          "scanned_checkpoints": 3,
+          "scanned_threads": 1,
+          "source_db_id": "p2-missing_allowlist-00",
+          "typed_objects": [
+            "threadferry.graph_cases.Payload"
+          ],
+          "unchanged": true
+        },
+        "postgresql_ok": true,
+        "sqlite": {
+          "backend": "sqlite",
+          "repair_copy_created": true,
+          "repair_plan_can_repair": true,
+          "scan_ok": true,
+          "scanned_checkpoints": 3,
+          "scanned_threads": 1,
+          "sha256_after": "1634f9fb446a67ae0b39688eaeecfecd8c37474d75280457bc78873c8d536877",
+          "sha256_before": "1634f9fb446a67ae0b39688eaeecfecd8c37474d75280457bc78873c8d536877",
+          "source_db_id": "p2-missing_allowlist-00",
+          "unchanged": true
+        },
+        "sqlite_ok": true
+      },
+      "passed": true,
+      "threshold": "sqlite sha256 before==after; postgresql dump hash before==after; scans ok"
+    },
+    {
+      "description": "scan 10,000 checkpoints in <=10 min and <=2 GB",
+      "id": "S6",
+      "observed": {
+        "checkpoints": 10000,
+        "exit_code": 0,
+        "max_rss_kb": 71888,
+        "passed_field": true,
+        "threads": 10000,
+        "time_log_exit_status": 0,
+        "time_log_matches_report": true,
+        "time_log_max_rss_kb": 71888,
+        "time_log_present": true,
+        "time_log_wall_s": 0.2,
+        "wall_s": 0.2
+      },
+      "passed": true,
+      "threshold": "checkpoints>=10000, wall_s<=600, max_rss_kb<=2097152, exit 0, time log matches"
+    }
+  ],
+  "evidence_sha256": {
+    "backends.json": "7630b98238048c2d384558a8b0ae8d49530c30d3e3d0a8f3442c3cc01db8ce16",
+    "classification.json": "a21c1eb275ad6996e5326d9615cfccbe0ff64359ffbea15dad780b09354fdb73",
+    "controls.json": "6165832f8594f445cb67e7a99fbe9fa9f6bea7f8ad7008797c12bcb0991de93b",
+    "perf.json": "32be78b10179bf160bab8154303b5e2afbf2a2729c462acb86b013547dad0d4c",
+    "repairs.json": "253746a07f9dd91dcb4dc80487dd97218496f97668b461c8811c99071df90293",
+    "repro.json": "cc7d35611876f4ac229f2ac782d241d0bcff4f2531685e2bb0f99c485e8c2b84",
+    "scan_time_v.log": "dd51b8d14140296129dd79143f8e289fbfbec10148edece7573e0f172f2fcdc2"
+  },
+  "gate_passed": true,
+  "gate_source": "GATE.md (pre-registered, copied from proposals/batch-10-selected.md)",
+  "kill_criteria": [
+    {
+      "description": "either reproduction (#7695 or strict-mode silent change) fails",
+      "id": "K1",
+      "observed": {
+        "reproduced_7695": true,
+        "reproduced_strict": true,
+        "versions_ok": true
+      },
+      "triggered": false
+    },
+    {
+      "description": "simply loading each thread in new env already catches >=95% failures (baseline.recall)",
+      "id": "K2",
+      "observed": {
+        "actual_failures": 90,
+        "baseline_recall": 0.26666666666666666,
+        "caught_failures": 24,
+        "threshold": 0.95
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "schema": "threadferry.gate/v1"
+}

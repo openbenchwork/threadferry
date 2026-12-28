@@ -1,0 +1,105 @@
+{
+  "criterion": "S2",
+  "description": "reproduce #7695 on langgraph 1.2.9 with checkpoint 4.1.1, and strict-mode silent change",
+  "repro_7695": {
+    "broken": {
+      "error": "AttributeError: 'dict' object has no attribute 'label'",
+      "payload_type": "dict",
+      "result": null,
+      "resume_ok": false
+    },
+    "control": {
+      "error": null,
+      "payload_type": "UserModel",
+      "result": "{'payload': UserModel(value=100, label='test_label')}",
+      "resume_ok": true
+    },
+    "id": "repro-7695",
+    "issue": "langgraph-7695",
+    "reproduced": true,
+    "versions": {
+      "langgraph": "1.2.9",
+      "langgraph-checkpoint": "4.1.1",
+      "langgraph-checkpoint-sqlite": "3.0.3",
+      "pydantic": "2.14.4"
+    }
+  },
+  "reproduced": true,
+  "rows": [
+    {
+      "broken": {
+        "error": "AttributeError: 'dict' object has no attribute 'label'",
+        "payload_type": "dict",
+        "result": null,
+        "resume_ok": false
+      },
+      "control": {
+        "error": null,
+        "payload_type": "UserModel",
+        "result": "{'payload': UserModel(value=100, label='test_label')}",
+        "resume_ok": true
+      },
+      "id": "repro-7695",
+      "issue": "langgraph-7695",
+      "reproduced": true,
+      "versions": {
+        "langgraph": "1.2.9",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-checkpoint-sqlite": "3.0.3",
+        "pydantic": "2.14.4"
+      }
+    },
+    {
+      "blocked_loaded": {
+        "label": "test",
+        "value": 100
+      },
+      "blocked_loaded_type": "dict",
+      "blocked_raised": false,
+      "control_loaded_type": "UserModel",
+      "control_value": {
+        "label": "test",
+        "value": 100
+      },
+      "id": "repro-strict-silent",
+      "issue": "strict-mode-silent-change",
+      "reproduced": true,
+      "versions": {
+        "langgraph": "1.2.9",
+        "langgraph-checkpoint": "4.1.1",
+        "langgraph-checkpoint-sqlite": "3.0.3",
+        "pydantic": "2.14.4"
+      }
+    }
+  ],
+  "strict_mode_silent": {
+    "blocked_loaded": {
+      "label": "test",
+      "value": 100
+    },
+    "blocked_loaded_type": "dict",
+    "blocked_raised": false,
+    "control_loaded_type": "UserModel",
+    "control_value": {
+      "label": "test",
+      "value": 100
+    },
+    "id": "repro-strict-silent",
+    "issue": "strict-mode-silent-change",
+    "reproduced": true,
+    "versions": {
+      "langgraph": "1.2.9",
+      "langgraph-checkpoint": "4.1.1",
+      "langgraph-checkpoint-sqlite": "3.0.3",
+      "pydantic": "2.14.4"
+    }
+  },
+  "threshold": {
+    "issue_7695_reproduced": true,
+    "strict_mode_silent_reproduced": true,
+    "versions": {
+      "langgraph": "1.2.9",
+      "langgraph-checkpoint": "4.1.1"
+    }
+  }
+}
